@@ -87,3 +87,14 @@ h1 { font-size: clamp(4.5rem, 9vw, 8.8rem); letter-spacing: -.075em; line-height
 .contact-link { flex-shrink: 0; transition: color .2s, text-underline-offset .2s; }
 .contact-link:hover, .contact-link:focus-visible { color: var(--rust); text-underline-offset: .55em; }
 
+@media (width < 44rem) {
+    .hero, .intro, .skill-list, .projects, .contact { flex-direction: column; align-items: stretch; gap: 1.5rem; }
+    .game-print { flex: auto; width: 100%; aspect-ratio: 1.8; }
+    .playing-card { inset: 10% 34%; }
+    .hero-copy, .intro div { flex: auto; }
+    .contact-link { align-self: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition-duration: 0s !important; }
+    .project:hover, .project:focus-visible { transform: none; }
+}
