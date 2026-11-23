@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Luis Esparza’s web development portfolio. Explore responsive layouts, interface experiments, and the games that inspire them.">
+    <title>Luis Esparza | Web Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="masthead frame" id="top">
+        <div class="topbar">
+            <a class="monogram" href="#top" aria-label="Luis Esparza, back to top">LE<span>.</span></a>
+            <nav aria-label="Main navigation">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Work</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+        <div class="hero">
+            <div class="hero-copy">
+                <p class="kicker">Web development portfolio</p>
+                <h1>Luis<br>Esparza<span>.</span></h1>
+                <p class="lead">I build for the web with a soft spot for games, puzzles, and small details that respond to you.</p>
+                <a class="action" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
+            </div>
+            <div class="game-print" aria-hidden="true">
+                <div class="playing-card rear-card"></div>
+                <div class="playing-card face-card">
+                    <span class="rank">N</span><span class="knight">♞</span><span class="rank bottom">N</span>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main id="main">
+        <section id="about" class="frame intro">
+            <h2>About me</h2>
+            <div><p>I’m Luis, a web development student who enjoys figuring out how things fit together. In chess, I look for the next good move. On a webpage, I look for the small change that makes the next step easier to see.</p>
+            <p>I’m learning to build with HTML and CSS, starting with pages that read well on a phone and controls that feel good to use.</p></div>
+        </section>
+        <section id="skills" class="frame skills">
+            <h2>Skills &amp; interests</h2>
+            <ul class="skill-list">
+                <li><h3>Page structure</h3><p>Semantic HTML, clear headings, and links that tell you where they lead.</p></li>
+                <li><h3>Responsive CSS</h3><p>Flexbox, spacing, and media queries that give content room on any screen.</p></li>
+                <li><h3>Games &amp; interaction</h3><p>Chess positions, Balatro combinations, and the visual cues that make a move feel satisfying.</p></li>
+            </ul>
+        </section>
+        <section id="projects" class="work">
+            <div class="frame">
+                <h2>Selected work</h2>
+                <div class="projects">
+                    <a class="project" href="../week-04-exercise-02/">
+                        <div class="art collection-art"><img src="../week-04-exercise-02/chess.svg" alt="Chessboard illustration from the game collection"></div>
+                        <div class="project-body"><small>Responsive layout</small><h3>My Favorite Games <span aria-hidden="true">↗</span></h3>
+                        <p>Six games, six reasons to play. A flexible card layout moves from a single stack on mobile to three columns on desktop.</p></div>
+                    </a>
+                    <a class="project" href="../week-05-exercise-01/">
+                        <div class="art"><img src="assets/spring-press.png" width="840" height="400" alt="Spring Press button before and during hover, showing how its shadow shrinks"></div>
+                        <div class="project-body"><small>Interaction study</small><h3>Interactive Buttons <span aria-hidden="true">↗</span></h3>
+                        <p>Six ways to respond to a pointer. In Spring Press, the button sinks toward its shadow to give a flat control a sense of depth.</p></div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer id="contact" class="frame contact">
+        <div><h2>Get in touch</h2><p>Have a question about a project? Start a public conversation on GitHub.</p></div>
+        <a class="contact-link" href="https://github.com/chICK31/cmpa-3304-course-portfolio/issues/new">Contact Luis on GitHub <span aria-hidden="true">↗</span></a>
+    </footer>
+</body>
+</html>
